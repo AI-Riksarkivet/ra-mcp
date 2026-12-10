@@ -1,0 +1,163 @@
+{
+  "@graph": [
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3",
+      "@type": [
+        "schema:ArchiveComponent",
+        "rico:RecordSet"
+      ],
+      "schema:additionalType": {
+        "@id": "http://data.riksarkivet.se/concept/ArchiveUnitType/Fonds"
+      },
+      "rico:hasRecordSetType": {
+        "@id": "ric-rst:Fonds"
+      },
+      "schema:identifier": "SE/RA/310187",
+      "rico:hasOrHadIdentifier": [
+        {
+          "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#referenceCode"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#extraId"
+        }
+      ],
+      "rico:hasInstantiation": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#instantiation_physical"
+      },
+      "schema:name": "Kommissorialrätt i Stockholm ang trolldomsväsendet",
+      "rico:name": "Kommissorialrätt i Stockholm ang trolldomsväsendet",
+      "rico:thingIsSourceOfWholePartRelation": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#hasParts"
+      },
+      "schema:hasPart": [
+        {
+          "@id": "http://data.riksarkivet.se/archive/Tznz2w2rhLCWPu7gjQ9zPC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KtMcpoy6Z2BSCxzP4eyL5H"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Ll4xWwMXZ4g3eQsWDfx9b1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IHvPEZSqLKMrBy6EbDPmo0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Pb37opuiSqsR0Dxf5G0vy3"
+        }
+      ],
+      "rico:recordResourceOrInstantiationIsSourceOfProvenanceRelation": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#provenance_01"
+      },
+      "schema:creator": {
+        "@id": "http://data.riksarkivet.se/agent/iFeTA8hDrH646m3GjpvwY3"
+      },
+      "rico:recordResourceOrInstantiationIsTargetOfRecordResourceHoldingRelation": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#archivalInstitution"
+      },
+      "schema:holdingArchive": {
+        "@id": "http://data.riksarkivet.se/agent/nyzaW7QeDCHdbK0a2Umzd9"
+      },
+      "dct:coverage": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#date_01"
+      },
+      "rico:isAssociatedWithDate": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#date_01"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#referenceCode",
+      "@type": "rico:Identifier",
+      "rico:hasIdentifierType": {
+        "@id": "http://data.riksarkivet.se/concept/IdentifierType/ReferenceCode"
+      },
+      "rico:textualValue": "SE/RA/310187"
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#instantiation_physical",
+      "@type": "rico:Instantiation",
+      "rico:instantiationOf": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3"
+      },
+      "rico:hasRepresentationType": {
+        "@id": "http://data.riksarkivet.se/concept/RicoRepresentationType/Analog"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#extraId",
+      "@type": "rico:Identifier",
+      "rico:hasIdentifierType": {
+        "@id": "http://data.riksarkivet.se/concept/IdentifierType/ExtraId"
+      },
+      "rico:textualValue": "ÄK187"
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#hasParts",
+      "@type": "rico:WholePartRelation",
+      "rico:wholePartRelationHasSource": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3"
+      },
+      "rico:wholePartRelationHasTarget": [
+        {
+          "@id": "http://data.riksarkivet.se/archive/Tznz2w2rhLCWPu7gjQ9zPC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KtMcpoy6Z2BSCxzP4eyL5H"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Ll4xWwMXZ4g3eQsWDfx9b1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IHvPEZSqLKMrBy6EbDPmo0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Pb37opuiSqsR0Dxf5G0vy3"
+        }
+      ]
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#provenance_01",
+      "@type": "rico:ProvenanceRelation",
+      "rico:provenanceRelationHasSource": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3"
+      },
+      "rico:provenanceRelationHasTarget": {
+        "@id": "http://data.riksarkivet.se/agent/iFeTA8hDrH646m3GjpvwY3"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#archivalInstitution",
+      "@type": "rico:RecordResourceHoldingRelation",
+      "rico:recordResourceHoldingRelationHasTarget": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3"
+      },
+      "rico:recordResourceHoldingRelationHasSource": {
+        "@id": "http://data.riksarkivet.se/agent/nyzaW7QeDCHdbK0a2Umzd9"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3#date_01",
+      "@type": [
+        "dct:PeriodOfTime",
+        "rico:SingleDate"
+      ],
+      "schema:additionalType": {
+        "@id": "http://data.riksarkivet.se/concept/DateType/PrimaryTime"
+      },
+      "schema:startDate": "1676",
+      "rico:textualValue": "1676"
+    }
+  ],
+  "@context": {
+    "schema": "https://schema.org/",
+    "rico": "https://www.ica.org/standards/RiC/ontology#",
+    "ric-rst": "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#",
+    "dct": "http://purl.org/dc/terms/"
+  }
+}

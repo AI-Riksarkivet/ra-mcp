@@ -1,0 +1,119 @@
+{
+  "@graph": [
+    {
+      "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1",
+      "@type": [
+        "schema:ArchiveComponent",
+        "rico:Record"
+      ],
+      "schema:additionalType": {
+        "@id": "http://data.riksarkivet.se/concept/ArchiveUnitType/Volume"
+      },
+      "rico:hasContentOfType": {
+        "@id": "http://data.riksarkivet.se/concept/ArchiveUnitType/Volume"
+      },
+      "schema:identifier": "SE/RA/310187/1",
+      "rico:hasOrHadIdentifier": [
+        {
+          "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#referenceCode"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#extraId"
+        }
+      ],
+      "rico:hasInstantiation": [
+        {
+          "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#instantiation_physical"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#instantiation_01"
+        }
+      ],
+      "schema:isPartOf": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3"
+      },
+      "rico:thingIsTargetOfWholePartRelation": {
+        "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#isPartOf"
+      },
+      "skos:note": "Protokoll 30 juni 1676 - 3 juli 1677. Band",
+      "rico:descriptiveNote": "Protokoll 30 juni 1676 - 3 juli 1677. Band",
+      "dct:coverage": {
+        "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#date_01"
+      },
+      "rico:isAssociatedWithDate": {
+        "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#date_01"
+      },
+      "schema:image": {
+        "@id": "https://lbiiif.riksarkivet.se/arkis!R0001203/manifest"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#referenceCode",
+      "@type": "rico:Identifier",
+      "rico:hasIdentifierType": {
+        "@id": "http://data.riksarkivet.se/concept/IdentifierType/ReferenceCode"
+      },
+      "rico:textualValue": "SE/RA/310187/1"
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#instantiation_physical",
+      "@type": "rico:Instantiation",
+      "rico:instantiationOf": {
+        "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1"
+      },
+      "rico:hasRepresentationType": {
+        "@id": "http://data.riksarkivet.se/concept/RicoRepresentationType/Analog"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#instantiation_01",
+      "@type": "rico:Instantiation",
+      "rico:instantiationOf": {
+        "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1"
+      },
+      "rico:hasRepresentationType": {
+        "@id": "http://data.riksarkivet.se/concept/RicoRepresentationType/Image"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#extraId",
+      "@type": "rico:Identifier",
+      "rico:hasIdentifierType": {
+        "@id": "http://data.riksarkivet.se/concept/IdentifierType/ExtraId"
+      },
+      "rico:textualValue": "1"
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#isPartOf",
+      "@type": "rico:WholePartRelation",
+      "rico:wholePartRelationHasSource": {
+        "@id": "http://data.riksarkivet.se/archive/HIUNeBUQrH6d0002H087k3"
+      },
+      "rico:wholePartRelationHasTarget": {
+        "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/yGQHHgW0hQVANqVjuw6fZ1#date_01",
+      "@type": [
+        "dct:PeriodOfTime",
+        "rico:DateRange"
+      ],
+      "schema:additionalType": {
+        "@id": "http://data.riksarkivet.se/concept/DateType/Timespan"
+      },
+      "schema:startDate": "1676",
+      "rico:textualValue": [
+        "1676",
+        "1677"
+      ],
+      "schema:endDate": "1677"
+    }
+  ],
+  "@context": {
+    "schema": "https://schema.org/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "rico": "https://www.ica.org/standards/RiC/ontology#",
+    "dct": "http://purl.org/dc/terms/"
+  }
+}

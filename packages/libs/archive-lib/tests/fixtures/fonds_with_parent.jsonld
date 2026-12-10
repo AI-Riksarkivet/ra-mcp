@@ -1,0 +1,1999 @@
+{
+  "@graph": [
+    {
+      "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3",
+      "@type": [
+        "schema:ArchiveComponent",
+        "rico:RecordSet"
+      ],
+      "schema:additionalType": {
+        "@id": "http://data.riksarkivet.se/concept/ArchiveUnitType/Fonds"
+      },
+      "rico:hasRecordSetType": {
+        "@id": "ric-rst:Fonds"
+      },
+      "schema:identifier": "SE/RA/420422/01",
+      "rico:hasOrHadIdentifier": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#referenceCode"
+      },
+      "rico:hasInstantiation": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#instantiation_physical"
+      },
+      "schema:name": "Svea Hovrätt\r\nHuvudarkivet",
+      "rico:name": "Svea Hovrätt\r\nHuvudarkivet",
+      "schema:isPartOf": {
+        "@id": "http://data.riksarkivet.se/archive/d4INeBUQrH6d0002H087k3"
+      },
+      "rico:thingIsTargetOfWholePartRelation": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#isPartOf"
+      },
+      "rico:thingIsSourceOfWholePartRelation": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#hasParts"
+      },
+      "schema:hasPart": [
+        {
+          "@id": "http://data.riksarkivet.se/archive/1kEe0YpypQTL9m00yFSe13"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/p1W0xkOJQ4UlrG0NWztfn6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UmqJ41MkWaEOBm0TLiWZN3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IXmqDYdis4z87W0QZ4Fhd6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KGjrhv5Izw76qG0UcaoYB4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zXsZupzkg5BXWa0FrBIT48"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kGsc9k6KMKEntm1Up70Vk1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/H3hplxnE64sGZ02152UgK0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/veWQqlSk7422CW24zIauN5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/V1wimBCSqK2uWm3JBPZMy0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GWNbciwVW4MjqW3KbNxCT0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IoLz7Ec6P2FPn81oWsPWW5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bGyH5IubwYJJx07tf2Rjv3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GH6d9uMmq4MW00LzA240G7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/BzbM0MhxGAVIVGDWFYNXT6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6GUaymMCFgJEbWDdcOyEx9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/A1r7bg7zGAHSd8EwdECUv1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/K4OaZemoo4oEP0WiF9E1b3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Vx93t5OAVaz9W0H6W1CYG4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5zvg4tk5MwB2y09F3aCCx0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Oly68JzRVPAaj0G00QJvC1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kqb49EE7mqIt6H1OwPKu52"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Kh6syXiyzqZnTO8M8zmVzz0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/jQqX49zAhoJ7U8Y46eKrl1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7s0JpzS1eYFVY8bksuE0D5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/eLBfWJ1TuaY6DXCRwlAun0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/gQY2ChTdeKQWTnCbTT1300"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/d5sGCEhoT4UK01DxecFoY1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/I2gy5NwxfgJ1I8dAFBd9o4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/D9x7mPaC54gpNnEmsOiTH1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FPZIX4X1XaMMwXFSrz79M7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/LMWc5gkMv4ksaHGQDe1jw1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/gvrIUczb3gPISOjQleyJS8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fCOCH2Ds1KIrWHXlf6WhB2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bbqz4bgmWY5QgesTzSZj1D"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Kvia6SKiLKUJO1kFzBoBS1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ilywagpoYgD9lmupDabhz4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/61Xa8Jq3K4o90Y0D80zkn0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lhYe6dJOLqEJeo4yMoe8m6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/x949uy0oB2BOr93JWUbMw3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/smNMd0oEzgTEyKXzoIH29H"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pzqWDKJzIPDg6OY0FnhUT2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/uySjm0ecngVPjn5bJm4V60"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iwvKNEgx7aEE72M81qTH71"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/udRKt8txXKgMSYNa1W0Fs2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/g6kFq0Rnma2bzfBzHC5gu3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/C8iyWjHYDIHBM9C0Ugm056"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/LHrrycoLYYRLf1Fvv336w3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yy7rl0Zz1gYtN8KFjRzYcf"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ae8eUU0Le4YXKIa0n9KNc3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7EWBtF4W7aUPaYlcMahSd0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dAXZI9LeQK29WYtC40XYd1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/mhLW3PkrXqYvHotfWXLqz7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lPldOWmCZKAseYuvFhdxQ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Rbm3ywNUvQJCHXTGWvbcv7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kbyAOPmj5gV0snUhTyzOg8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Qj7z8zYIm16jp8mtNnKXgF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/SMiSemadyYA0V9XvIA3H00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FUjtqKnoAqzLW1YMHvbaQ7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rneR9A6vM4UyzOnJyP5na0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8g0abs9JMqoC5pGIdx8vn3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/TIcnhyIOR2N4zaqZ6EmW17"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/14lzGzFI1H0iS8v0sjYTJ9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zmanw4YwPw1NNfoX8Jlk23"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7NKIWxH75K2OgJlMuqdmT2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nya2pzKyMuWqzpF3FD09Bo"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Z53qJzaXbwP4EPwkQDWAy6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/LdPEPiGFRaApwZub9gKZD1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/V8qoploynw5MRHyI1lcGw9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WyjXzAarN9Fd0GzcebIyjG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/E7sRqmlnpKY1CJzrEKzMD3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fD04JbBdzQLOJA2Ohc2zDF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0O7arsfrEKUfzw5jSe3rW0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xelVRcAfoKsmJKDD1l3DL0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ESTIaGBYl42WV4IfimYYr2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/4sewg63tDakTgqIj0FxJe2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FcwkCIBLiakx8aKV5GYNS0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/nnnKJByJDgBBEQCjwtTpH3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/2DbaLp5Ns4zILgDbhsMJO4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/nYLhckI8UKAr2KScXwk1t3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kVowZWhEKqO0P4T0YptcQ2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/m9jvkj78c4wBwKi3459xv3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/hdZC2BVTFK2XiKkyyUuXx8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/OnHXCVS0S4wrb4llJfYII1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xjzfsrKnLoJ1CIPyG1y01N"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/9x0BIjnL54Easaq8kqlwc1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iAphYI387asLGqrCTFyVe4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WhFkYzyyJ4ZGxCciVTqWxD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/OYNrzL02UYNHW2QypOmGAA"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/amdhNRHofqMUa4tgcDMJ53"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/l8Wv82s1EKw8f4yixCQW17"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wcLN6ScyvoHLc2VqmLw1b7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/K3zBJn75zyWLyNKx491kyy1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/G55HP5X01asgCbHscG2Cy3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wD5htiF9Waw0rbK36yaC54"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/oyDwBf9KGg95ugh9Df2zD8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/TiCyPJfS3QHPz9LkUDF0A5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/PodkXAMAcace0rPfSDeOg1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bid6XZqxQ4zN0wt895XQg4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/SQ89owowPKUmIrlKyG1eA1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/l3kspcztXgRUBYvvveJE96"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/PgjpIyMeiQDRAgvwmdCh60"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/y2IydLDRzYZW2wkt7cO3xV"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/mXejQc98HK2PJ5tZfpXdy4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zs2xBAY7KY3DfAzY7XyhgI"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IqIysSi2u2NS2p7wlvjGP0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rVXDFg7vyw9RAJBLLKlab7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/JZ5h2SK9oKUwDcSB2rzNN1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FL0MdGWWta6W8MURWwyzN2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xEbKZvfH64MKhsWyBxu4x1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/MG8yrKI67Y17j3JBiyyIlJ"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/X3inBt4y9YNAJZJy95zem0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bbICf5pPUqzLExM0U3bQ36"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/y32zUdTaM1DaG1i9zwtpF5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wx8EjIxaTakT26pvKltEP3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nyp8tyLstv6dojj0CGr1U3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/47RIdxXE3K2HScqcpnvf72"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nr6nwB3r7aceyJSkUTuPj1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/9jXpFQAIwKcSQswRtzXpO7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UVrOFWCSras2PcxWRH1s21"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/EFXuj8P4sakj06yxUYukt4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/jlrxC17IwazB4xWQe3kzpE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NgpCWGy2mQ5A6pZikkXfz6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pkNzyM6nFj0jJLozCxaW0U"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pahW7EYZTaob5tGlzbRDl7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/RRiWsuQZpagFJdIZbzTEB6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GjpfGUOnE4sJftIyzz8lkE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zqMhG25MHI5C8ZgAoWzou2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Ebz9nOwqWI9BThjCQwHoY0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/TkmUb8ejEazRaxmbW52ZzA"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fRh8ycMzOTEevTuLooEel6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/JdxxBRqnygVQUZnDmaT942"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0xq8Qh0uLaz8eRnJ539NC1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wFAOGOWJB4kzg3o4IBkaU0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7uHudl8jsKIkP7nW03EI00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zPrX5puFCw927hyL1NVQU9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/HPQA9rnNRaE597yGI54HY2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zQXGzBduAj3aJHzqLTQneG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ifEu0Qo76Ksdm802Gwwht1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/cNGBRveJB4csi80nPAEx40"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wIPUuj8AxqA2RO3KV06ju2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/396V6SMyzD1aDw35qpu800"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0AOGAjRQy23PR47g04DMu3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/b07krm6b9qIrJuFMJROLd0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/laZSpxdR24wrjOFdAo0yM6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/e0EwU141aq6508RcKYyQN3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rt3vCJetZKs3oeRf9RAlR1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lzv4UyPmXLFlaM7APT3B25"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WYyzSYXiQPElOz3ePuAf7O"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/9clciai6uKkpjeTyny9zNV"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ZIPGxYYPqKO0Y8V35EuLy4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vEfzp0mYWAV6y2BM3N1Du4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/MVuHQHWIyoJ9zACmOkcTPD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7XvYSOvAvqQaZOs2CG20p3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/3fKVQPyvZITUoaStaO0Ms0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/osNhHAx2wqcZzSV5cXNCy8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FD2wYZz4rw9CeSVdSUh2C6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Bhm6U2OTV4EwUP4Q09iVq3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FGRC9Oxe9asxZP4hPFmLR0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/byEyyn26WzJALVaJDsy1yF3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UQhHTUbCBazPuKYmdpoz2E"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dtlUfMydDINTPqYpODJOyA"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/U7ldWyCJboFKK4ZMz2yf0H"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fTo2i2HbzA1RPaZZiW1zOC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zmx0JJN0uwTNycINe9iKQ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zQo2O2SN8INRyAJzyILFbT"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/m3YKNfjKga6YovGzmQuCs6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aqpRqyDzxj0hvIKOky8aQD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FJxK5qIy0o38iSfUziYCr8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/r3xygsKQZI5KDagswJTw00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/PHz9DuKnyDBizfAnYRWflI"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pM9ZWgm1cKMbsPNzt8Vsv7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vketp2OkywPNbCitfwlWyE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/se9okPtItagmw9RbIANBC1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/XBsmKGDlBKQI09Tkil40F0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/uuyXDEefwo5FMCoJ5xuOx0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/z6zIIOzjXIWpdTCupxyPvG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GOpP99kG6aMpifpKihOTj2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/q6Cnl00vX4z9w4vuDlGKi7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/i1EtNfLYk4AH4vrbnORCo1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/HABnYCI9WKYZzCxnmWHly2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NkIBmXRbF4QCjPu0LGVzD1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/eIFnheQtzw1RuyVDAHZSW7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/JXz1zbvjSn0ZwIVSn3jCu5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GR9opkqXv4EcHA17hdAFO1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6HYzFbkGUIBKBb2W8uCjr2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dwoKrVFXE4AvLgED7Dz2T2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/AcitUIlC1aAM8wO5Sm1qB3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/4oRUtLIFJ4z3vTDRqiIxC4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/e3vxzWhBtwN0CjFIPsx6s0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bQVJ5m3hfKsidQVnz1i3W0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5VnDPR6iIKQNzLGTpdqN64"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UKAUHYu3Fq6iyrKz38sOPC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Qs9NiJkveagy3DLONaAyLF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Ia5xa1Uq0KoTugi0U5E9d3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/2srG0cr9Aa2sSAkvZfRZz0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FnfGcSedaqzFjjOn001jL7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IzljYEZgGoHSFrQeiZdEQ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Wv0dZzQzG9Bfkgjg8831F9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vsJezWEJo217GTS08I39e4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NuRKbjBcTKg1qwxI5nGp82"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/qeDsUdYeP4gLJQzBaKc0y4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/MH0Z6M4TaKolggzyQjRj14"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5uuytnf4kQRGsTc8Hhs3b4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8Ymwtez3zD7jYkpMxrjGI7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/s26MpVxuf4kyIrdMEeefM0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7YTckzee8A16W5dN4yPWeD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aXM4xydGxgDGMTdn1ssqd1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/AzxglcvfcAHG05f4QrdIw7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/1vJfovIbfqA9OhOjM3bIa3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6dJbXeHey2JDlDjyritujC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aR0B3hPowqk5kRaOk4Alp1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yA1AE1y0Xn9fikvjsAp0d3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/DLkoyuBKNwLEVbpUqEQWy7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Logd3Jm5sqQoXBkPJTzBP1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/N6IL8bQ3n46WpBpzAs0co5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zYpeYSaLMgP8uyyzBvap4n"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fGfnGFwAtqE0NhwCywz4k1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ARe6iyyF6D6l8kzTtPnID4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iTo1kTzJII10jyzsGHhYu0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Prpoh9U9RaEaQxzoygLMm0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yJOK0rB7qgB8nU5OxPBhp6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/QoUBjxMSga2LxCB3QIBCz2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Bcijo3XkjKoOzk6yHcLeP7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8KHgwSYMXq2hNCEEbLK7J2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/J65WYpL0S4Affy8yLMKzhG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5cSU2cFg8qQjCSJHi5zbR2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/tr4t31Qz6IL8h69v02fxJ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/L9Rh0WIBMaURbSQkGR4VD2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8OXlCct1f4sKoiVElhuU13"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/gwYazmo70ID47EGO4aVju6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/VnskIlenhqklSSXOf3y330"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/eY9WRkyQegJPHkHm07eEv3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/G0OlLi3cygNB5cHzDsY018"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/qLNOMOz9vI1IQz9jqltvPD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dWXG5he6a4wqfSe25R0NZ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5OaKhficSKkDtCeX0993L1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/x6Fp4epHE4s7zkPrh4Zh57"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/sTKbSMZfp4UaQyQ9J2Mw77"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KDJPiOqn2K62eyQCJviW60"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/F0Qz216oqoBSZ6RUqz0ZgE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/XC6x65HJvaQS5iyC7YjGS6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xYyO84YYHY20NcXbeNC4b6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/HWv916gzMw94QUZyl61FUF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/h82lpq6yFoBR6kb2qG1We7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/sejrqa6eK4QW0DF3PZWx91"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/n9EcHTeqO4U8RTFyBcrQR5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/s4kNS9cqfKE0pTM35ecEo3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bDjWGlKU3aoJeTRDoBDyz6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/r7R9Ifi74aktUTRlG0Kzy4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/uz8M7zHdGj8izLhhOieLAT"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zMzXSHP7nD8huBNuNW6vy9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/1k9E3IPfva6TYDWoy5TxE1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0isZ5cZkQKUZlTXE419kd3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aly1vJz4Q56Yv7OaiRb05F"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kHyzEZwWjT2k6VPam2DAPF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/62awdIBDMKsuEyqUu04GN0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/QqPP9zQoz1CYz5jZXYgE5E"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IdpEJE10AaYsUyt3YmoAy1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/BDcHEiUyGY38JctNkp0H20"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/qAOhyTrlGQ38NkwVRJjNzC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/hGpLHqg8hqgJ4yyRe6lzKG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0sUXEzRKSQFVxczoR9rRH8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/H2hpDbNn14scxjzdWqAaJ1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GMD54XVxWK2XNyzyD7myW0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ikUl82uB9KIxHU1yyMbtf2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/W7o0qVhEIq2y6zWyxFnz62"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/3ZHQii0ZhaQa1U520xKVz5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7AvW7aBRqqQpVU80NRyil0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6UnXFcqjh4I26zCpJeIsI6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/H4yzTEBaF5FekdcsJbsjj8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kIAIhty3YAG0F7EPc9DVW7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bVYppmyBvoDLotFhcKy1m0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rZkRvzBmwQ97pFGQi9gg44"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/irCw4iNDWq2npEZCmLu2o3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/3xPw8BUbsK6XNkba8ncqC3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lsN95KGNcKAHVkhiBJDyK2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/w1cXbKylyf8hXBj9yWUSmT"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KjFQmgRQAKU3AErKk58tw1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WTI3X0FfNqUc2EtTbUoBZ3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Xz3S4faER2O03tSKsuCVo2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wteDZJqJu46IfUuyanSyCB"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yySO3Pt10XEXjxl6T4UvUD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xy4xftWY4g7Nr7VyiF8gD1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UpdjL9CBu4G0dzWUTs8tT7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/BOKQ0LyStwF4O7WfSg0q00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/t9nEnlAl8qU5FzZj05NOk3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WdezzcxsyyJ9IeyHh7SW1V1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/acDG3stcpacE5zbq5EJPe0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/DcyvxiHMNQT4sVdiE0ynzH"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GtuPFALsQqUi1lG0nyJqy6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zbDCs98uFYJVRFf8Tz8e00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KfLIFCuZOqQHjVIzfp5wA4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/sG33fX8PhKERwVMayfYVV5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vsMROrzttw9BbVi3tG0PB7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/x7jRxVLzwA7BtFjrqQWwO6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/snOKol7Aa4cdmzkY05qON1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6NXnn187MK6v9lUjymlos2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NiUQpekQcKg3IFUqGccp00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Jihqv1XfkaMowVUtryvPm5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/OvqnQyJEKIPF2lmFD36l22"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/t3RVpK5IwqcfHFWnHfudu2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/i778fhDoaaMOjlYiflIiX1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0wk7cZWVnK2TdFaRw8u0s0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/SUWJTsXTKacFRFbWngz0U1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KmCharXOuazKhdopUK1eT5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iLggYxzppwR8HzvqHu0yS8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nh5vZ1jUjq6y97qe04MQV7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/QYt7XFhy2IVEbtrJpDLzn3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iz54S41u2w31BzwtIBqfqF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GG8xkkVztw3JX7tFSMLKN4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/cdTEzzBh71Cby3zbVP7lcr"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yeo8GWrEmI3FPzzy5qKr8e"
+        }
+      ],
+      "rico:recordResourceOrInstantiationIsSourceOfProvenanceRelation": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#provenance_01"
+      },
+      "schema:creator": {
+        "@id": "http://data.riksarkivet.se/agent/YVWTA8hDrH646m3GjpvwY3"
+      },
+      "skos:note": "Volymer placerade 3043 utgörs av Janus Regius (D:I:1), stadgar om rättegångsprocess 1615 (EI:1c) samt handl. ang. Adelsvärds och Hildebrands fideikomiss.\r\nSvea hovrätt, domstolsarkivet 1948-1975 förvaras i Arninge.",
+      "rico:descriptiveNote": "Volymer placerade 3043 utgörs av Janus Regius (D:I:1), stadgar om rättegångsprocess 1615 (EI:1c) samt handl. ang. Adelsvärds och Hildebrands fideikomiss.\r\nSvea hovrätt, domstolsarkivet 1948-1975 förvaras i Arninge.",
+      "dct:coverage": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#date_01"
+      },
+      "rico:isAssociatedWithDate": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#date_01"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#referenceCode",
+      "@type": "rico:Identifier",
+      "rico:hasIdentifierType": {
+        "@id": "http://data.riksarkivet.se/concept/IdentifierType/ReferenceCode"
+      },
+      "rico:textualValue": "SE/RA/420422/01"
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#instantiation_physical",
+      "@type": "rico:Instantiation",
+      "rico:instantiationOf": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3"
+      },
+      "rico:hasRepresentationType": {
+        "@id": "http://data.riksarkivet.se/concept/RicoRepresentationType/Analog"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#isPartOf",
+      "@type": "rico:WholePartRelation",
+      "rico:wholePartRelationHasSource": {
+        "@id": "http://data.riksarkivet.se/archive/d4INeBUQrH6d0002H087k3"
+      },
+      "rico:wholePartRelationHasTarget": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#hasParts",
+      "@type": "rico:WholePartRelation",
+      "rico:wholePartRelationHasSource": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3"
+      },
+      "rico:wholePartRelationHasTarget": [
+        {
+          "@id": "http://data.riksarkivet.se/archive/1kEe0YpypQTL9m00yFSe13"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/p1W0xkOJQ4UlrG0NWztfn6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UmqJ41MkWaEOBm0TLiWZN3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IXmqDYdis4z87W0QZ4Fhd6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KGjrhv5Izw76qG0UcaoYB4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zXsZupzkg5BXWa0FrBIT48"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kGsc9k6KMKEntm1Up70Vk1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/H3hplxnE64sGZ02152UgK0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/veWQqlSk7422CW24zIauN5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/V1wimBCSqK2uWm3JBPZMy0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GWNbciwVW4MjqW3KbNxCT0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IoLz7Ec6P2FPn81oWsPWW5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bGyH5IubwYJJx07tf2Rjv3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GH6d9uMmq4MW00LzA240G7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/BzbM0MhxGAVIVGDWFYNXT6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6GUaymMCFgJEbWDdcOyEx9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/A1r7bg7zGAHSd8EwdECUv1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/K4OaZemoo4oEP0WiF9E1b3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Vx93t5OAVaz9W0H6W1CYG4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5zvg4tk5MwB2y09F3aCCx0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Oly68JzRVPAaj0G00QJvC1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kqb49EE7mqIt6H1OwPKu52"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Kh6syXiyzqZnTO8M8zmVzz0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/jQqX49zAhoJ7U8Y46eKrl1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7s0JpzS1eYFVY8bksuE0D5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/eLBfWJ1TuaY6DXCRwlAun0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/gQY2ChTdeKQWTnCbTT1300"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/d5sGCEhoT4UK01DxecFoY1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/I2gy5NwxfgJ1I8dAFBd9o4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/D9x7mPaC54gpNnEmsOiTH1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FPZIX4X1XaMMwXFSrz79M7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/LMWc5gkMv4ksaHGQDe1jw1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/gvrIUczb3gPISOjQleyJS8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fCOCH2Ds1KIrWHXlf6WhB2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bbqz4bgmWY5QgesTzSZj1D"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Kvia6SKiLKUJO1kFzBoBS1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ilywagpoYgD9lmupDabhz4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/61Xa8Jq3K4o90Y0D80zkn0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lhYe6dJOLqEJeo4yMoe8m6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/x949uy0oB2BOr93JWUbMw3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/smNMd0oEzgTEyKXzoIH29H"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pzqWDKJzIPDg6OY0FnhUT2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/uySjm0ecngVPjn5bJm4V60"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iwvKNEgx7aEE72M81qTH71"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/udRKt8txXKgMSYNa1W0Fs2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/g6kFq0Rnma2bzfBzHC5gu3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/C8iyWjHYDIHBM9C0Ugm056"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/LHrrycoLYYRLf1Fvv336w3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yy7rl0Zz1gYtN8KFjRzYcf"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ae8eUU0Le4YXKIa0n9KNc3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7EWBtF4W7aUPaYlcMahSd0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dAXZI9LeQK29WYtC40XYd1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/mhLW3PkrXqYvHotfWXLqz7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lPldOWmCZKAseYuvFhdxQ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Rbm3ywNUvQJCHXTGWvbcv7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kbyAOPmj5gV0snUhTyzOg8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Qj7z8zYIm16jp8mtNnKXgF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/SMiSemadyYA0V9XvIA3H00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FUjtqKnoAqzLW1YMHvbaQ7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rneR9A6vM4UyzOnJyP5na0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8g0abs9JMqoC5pGIdx8vn3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/TIcnhyIOR2N4zaqZ6EmW17"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/14lzGzFI1H0iS8v0sjYTJ9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zmanw4YwPw1NNfoX8Jlk23"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7NKIWxH75K2OgJlMuqdmT2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nya2pzKyMuWqzpF3FD09Bo"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Z53qJzaXbwP4EPwkQDWAy6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/LdPEPiGFRaApwZub9gKZD1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/V8qoploynw5MRHyI1lcGw9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WyjXzAarN9Fd0GzcebIyjG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/E7sRqmlnpKY1CJzrEKzMD3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fD04JbBdzQLOJA2Ohc2zDF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0O7arsfrEKUfzw5jSe3rW0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xelVRcAfoKsmJKDD1l3DL0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ESTIaGBYl42WV4IfimYYr2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/4sewg63tDakTgqIj0FxJe2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FcwkCIBLiakx8aKV5GYNS0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/nnnKJByJDgBBEQCjwtTpH3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/2DbaLp5Ns4zILgDbhsMJO4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/nYLhckI8UKAr2KScXwk1t3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kVowZWhEKqO0P4T0YptcQ2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/m9jvkj78c4wBwKi3459xv3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/hdZC2BVTFK2XiKkyyUuXx8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/OnHXCVS0S4wrb4llJfYII1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xjzfsrKnLoJ1CIPyG1y01N"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/9x0BIjnL54Easaq8kqlwc1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iAphYI387asLGqrCTFyVe4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WhFkYzyyJ4ZGxCciVTqWxD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/OYNrzL02UYNHW2QypOmGAA"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/amdhNRHofqMUa4tgcDMJ53"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/l8Wv82s1EKw8f4yixCQW17"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wcLN6ScyvoHLc2VqmLw1b7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/K3zBJn75zyWLyNKx491kyy1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/G55HP5X01asgCbHscG2Cy3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wD5htiF9Waw0rbK36yaC54"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/oyDwBf9KGg95ugh9Df2zD8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/TiCyPJfS3QHPz9LkUDF0A5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/PodkXAMAcace0rPfSDeOg1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bid6XZqxQ4zN0wt895XQg4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/SQ89owowPKUmIrlKyG1eA1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/l3kspcztXgRUBYvvveJE96"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/PgjpIyMeiQDRAgvwmdCh60"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/y2IydLDRzYZW2wkt7cO3xV"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/mXejQc98HK2PJ5tZfpXdy4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zs2xBAY7KY3DfAzY7XyhgI"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IqIysSi2u2NS2p7wlvjGP0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rVXDFg7vyw9RAJBLLKlab7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/JZ5h2SK9oKUwDcSB2rzNN1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FL0MdGWWta6W8MURWwyzN2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xEbKZvfH64MKhsWyBxu4x1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/MG8yrKI67Y17j3JBiyyIlJ"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/X3inBt4y9YNAJZJy95zem0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bbICf5pPUqzLExM0U3bQ36"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/y32zUdTaM1DaG1i9zwtpF5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wx8EjIxaTakT26pvKltEP3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nyp8tyLstv6dojj0CGr1U3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/47RIdxXE3K2HScqcpnvf72"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nr6nwB3r7aceyJSkUTuPj1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/9jXpFQAIwKcSQswRtzXpO7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UVrOFWCSras2PcxWRH1s21"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/EFXuj8P4sakj06yxUYukt4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/jlrxC17IwazB4xWQe3kzpE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NgpCWGy2mQ5A6pZikkXfz6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pkNzyM6nFj0jJLozCxaW0U"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pahW7EYZTaob5tGlzbRDl7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/RRiWsuQZpagFJdIZbzTEB6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GjpfGUOnE4sJftIyzz8lkE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zqMhG25MHI5C8ZgAoWzou2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Ebz9nOwqWI9BThjCQwHoY0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/TkmUb8ejEazRaxmbW52ZzA"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fRh8ycMzOTEevTuLooEel6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/JdxxBRqnygVQUZnDmaT942"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0xq8Qh0uLaz8eRnJ539NC1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wFAOGOWJB4kzg3o4IBkaU0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7uHudl8jsKIkP7nW03EI00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zPrX5puFCw927hyL1NVQU9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/HPQA9rnNRaE597yGI54HY2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zQXGzBduAj3aJHzqLTQneG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ifEu0Qo76Ksdm802Gwwht1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/cNGBRveJB4csi80nPAEx40"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wIPUuj8AxqA2RO3KV06ju2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/396V6SMyzD1aDw35qpu800"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0AOGAjRQy23PR47g04DMu3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/b07krm6b9qIrJuFMJROLd0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/laZSpxdR24wrjOFdAo0yM6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/e0EwU141aq6508RcKYyQN3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rt3vCJetZKs3oeRf9RAlR1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lzv4UyPmXLFlaM7APT3B25"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WYyzSYXiQPElOz3ePuAf7O"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/9clciai6uKkpjeTyny9zNV"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ZIPGxYYPqKO0Y8V35EuLy4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vEfzp0mYWAV6y2BM3N1Du4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/MVuHQHWIyoJ9zACmOkcTPD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7XvYSOvAvqQaZOs2CG20p3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/3fKVQPyvZITUoaStaO0Ms0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/osNhHAx2wqcZzSV5cXNCy8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FD2wYZz4rw9CeSVdSUh2C6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Bhm6U2OTV4EwUP4Q09iVq3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FGRC9Oxe9asxZP4hPFmLR0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/byEyyn26WzJALVaJDsy1yF3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UQhHTUbCBazPuKYmdpoz2E"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dtlUfMydDINTPqYpODJOyA"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/U7ldWyCJboFKK4ZMz2yf0H"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fTo2i2HbzA1RPaZZiW1zOC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zmx0JJN0uwTNycINe9iKQ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zQo2O2SN8INRyAJzyILFbT"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/m3YKNfjKga6YovGzmQuCs6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aqpRqyDzxj0hvIKOky8aQD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FJxK5qIy0o38iSfUziYCr8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/r3xygsKQZI5KDagswJTw00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/PHz9DuKnyDBizfAnYRWflI"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/pM9ZWgm1cKMbsPNzt8Vsv7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vketp2OkywPNbCitfwlWyE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/se9okPtItagmw9RbIANBC1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/XBsmKGDlBKQI09Tkil40F0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/uuyXDEefwo5FMCoJ5xuOx0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/z6zIIOzjXIWpdTCupxyPvG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GOpP99kG6aMpifpKihOTj2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/q6Cnl00vX4z9w4vuDlGKi7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/i1EtNfLYk4AH4vrbnORCo1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/HABnYCI9WKYZzCxnmWHly2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NkIBmXRbF4QCjPu0LGVzD1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/eIFnheQtzw1RuyVDAHZSW7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/JXz1zbvjSn0ZwIVSn3jCu5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GR9opkqXv4EcHA17hdAFO1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6HYzFbkGUIBKBb2W8uCjr2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dwoKrVFXE4AvLgED7Dz2T2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/AcitUIlC1aAM8wO5Sm1qB3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/4oRUtLIFJ4z3vTDRqiIxC4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/e3vxzWhBtwN0CjFIPsx6s0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bQVJ5m3hfKsidQVnz1i3W0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5VnDPR6iIKQNzLGTpdqN64"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UKAUHYu3Fq6iyrKz38sOPC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Qs9NiJkveagy3DLONaAyLF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Ia5xa1Uq0KoTugi0U5E9d3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/2srG0cr9Aa2sSAkvZfRZz0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/FnfGcSedaqzFjjOn001jL7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IzljYEZgGoHSFrQeiZdEQ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Wv0dZzQzG9Bfkgjg8831F9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vsJezWEJo217GTS08I39e4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NuRKbjBcTKg1qwxI5nGp82"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/qeDsUdYeP4gLJQzBaKc0y4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/MH0Z6M4TaKolggzyQjRj14"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5uuytnf4kQRGsTc8Hhs3b4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8Ymwtez3zD7jYkpMxrjGI7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/s26MpVxuf4kyIrdMEeefM0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7YTckzee8A16W5dN4yPWeD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aXM4xydGxgDGMTdn1ssqd1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/AzxglcvfcAHG05f4QrdIw7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/1vJfovIbfqA9OhOjM3bIa3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6dJbXeHey2JDlDjyritujC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aR0B3hPowqk5kRaOk4Alp1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yA1AE1y0Xn9fikvjsAp0d3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/DLkoyuBKNwLEVbpUqEQWy7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Logd3Jm5sqQoXBkPJTzBP1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/N6IL8bQ3n46WpBpzAs0co5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zYpeYSaLMgP8uyyzBvap4n"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/fGfnGFwAtqE0NhwCywz4k1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ARe6iyyF6D6l8kzTtPnID4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iTo1kTzJII10jyzsGHhYu0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Prpoh9U9RaEaQxzoygLMm0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yJOK0rB7qgB8nU5OxPBhp6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/QoUBjxMSga2LxCB3QIBCz2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Bcijo3XkjKoOzk6yHcLeP7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8KHgwSYMXq2hNCEEbLK7J2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/J65WYpL0S4Affy8yLMKzhG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5cSU2cFg8qQjCSJHi5zbR2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/tr4t31Qz6IL8h69v02fxJ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/L9Rh0WIBMaURbSQkGR4VD2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/8OXlCct1f4sKoiVElhuU13"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/gwYazmo70ID47EGO4aVju6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/VnskIlenhqklSSXOf3y330"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/eY9WRkyQegJPHkHm07eEv3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/G0OlLi3cygNB5cHzDsY018"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/qLNOMOz9vI1IQz9jqltvPD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/dWXG5he6a4wqfSe25R0NZ0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/5OaKhficSKkDtCeX0993L1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/x6Fp4epHE4s7zkPrh4Zh57"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/sTKbSMZfp4UaQyQ9J2Mw77"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KDJPiOqn2K62eyQCJviW60"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/F0Qz216oqoBSZ6RUqz0ZgE"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/XC6x65HJvaQS5iyC7YjGS6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xYyO84YYHY20NcXbeNC4b6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/HWv916gzMw94QUZyl61FUF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/h82lpq6yFoBR6kb2qG1We7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/sejrqa6eK4QW0DF3PZWx91"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/n9EcHTeqO4U8RTFyBcrQR5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/s4kNS9cqfKE0pTM35ecEo3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bDjWGlKU3aoJeTRDoBDyz6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/r7R9Ifi74aktUTRlG0Kzy4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/uz8M7zHdGj8izLhhOieLAT"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zMzXSHP7nD8huBNuNW6vy9"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/1k9E3IPfva6TYDWoy5TxE1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0isZ5cZkQKUZlTXE419kd3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/aly1vJz4Q56Yv7OaiRb05F"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kHyzEZwWjT2k6VPam2DAPF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/62awdIBDMKsuEyqUu04GN0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/QqPP9zQoz1CYz5jZXYgE5E"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/IdpEJE10AaYsUyt3YmoAy1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/BDcHEiUyGY38JctNkp0H20"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/qAOhyTrlGQ38NkwVRJjNzC"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/hGpLHqg8hqgJ4yyRe6lzKG"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0sUXEzRKSQFVxczoR9rRH8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/H2hpDbNn14scxjzdWqAaJ1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GMD54XVxWK2XNyzyD7myW0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/ikUl82uB9KIxHU1yyMbtf2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/W7o0qVhEIq2y6zWyxFnz62"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/3ZHQii0ZhaQa1U520xKVz5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/7AvW7aBRqqQpVU80NRyil0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6UnXFcqjh4I26zCpJeIsI6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/H4yzTEBaF5FekdcsJbsjj8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/kIAIhty3YAG0F7EPc9DVW7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/bVYppmyBvoDLotFhcKy1m0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/rZkRvzBmwQ97pFGQi9gg44"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/irCw4iNDWq2npEZCmLu2o3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/3xPw8BUbsK6XNkba8ncqC3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/lsN95KGNcKAHVkhiBJDyK2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/w1cXbKylyf8hXBj9yWUSmT"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KjFQmgRQAKU3AErKk58tw1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WTI3X0FfNqUc2EtTbUoBZ3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Xz3S4faER2O03tSKsuCVo2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/wteDZJqJu46IfUuyanSyCB"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yySO3Pt10XEXjxl6T4UvUD"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/xy4xftWY4g7Nr7VyiF8gD1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/UpdjL9CBu4G0dzWUTs8tT7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/BOKQ0LyStwF4O7WfSg0q00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/t9nEnlAl8qU5FzZj05NOk3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/WdezzcxsyyJ9IeyHh7SW1V1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/acDG3stcpacE5zbq5EJPe0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/DcyvxiHMNQT4sVdiE0ynzH"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GtuPFALsQqUi1lG0nyJqy6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/zbDCs98uFYJVRFf8Tz8e00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KfLIFCuZOqQHjVIzfp5wA4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/sG33fX8PhKERwVMayfYVV5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/vsMROrzttw9BbVi3tG0PB7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/x7jRxVLzwA7BtFjrqQWwO6"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/snOKol7Aa4cdmzkY05qON1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/6NXnn187MK6v9lUjymlos2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/NiUQpekQcKg3IFUqGccp00"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Jihqv1XfkaMowVUtryvPm5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/OvqnQyJEKIPF2lmFD36l22"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/t3RVpK5IwqcfHFWnHfudu2"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/i778fhDoaaMOjlYiflIiX1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/0wk7cZWVnK2TdFaRw8u0s0"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/SUWJTsXTKacFRFbWngz0U1"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/KmCharXOuazKhdopUK1eT5"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iLggYxzppwR8HzvqHu0yS8"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/Nh5vZ1jUjq6y97qe04MQV7"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/QYt7XFhy2IVEbtrJpDLzn3"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/iz54S41u2w31BzwtIBqfqF"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/GG8xkkVztw3JX7tFSMLKN4"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/cdTEzzBh71Cby3zbVP7lcr"
+        },
+        {
+          "@id": "http://data.riksarkivet.se/archive/yeo8GWrEmI3FPzzy5qKr8e"
+        }
+      ]
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#provenance_01",
+      "@type": "rico:ProvenanceRelation",
+      "rico:provenanceRelationHasSource": {
+        "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3"
+      },
+      "rico:provenanceRelationHasTarget": {
+        "@id": "http://data.riksarkivet.se/agent/YVWTA8hDrH646m3GjpvwY3"
+      }
+    },
+    {
+      "@id": "http://data.riksarkivet.se/archive/dKINeBUQrH6d0002H087k3#date_01",
+      "@type": [
+        "dct:PeriodOfTime",
+        "rico:DateRange"
+      ],
+      "schema:additionalType": {
+        "@id": "http://data.riksarkivet.se/concept/DateType/Timespan"
+      },
+      "schema:startDate": "1614",
+      "rico:textualValue": [
+        "1614",
+        "1950"
+      ],
+      "schema:endDate": "1950"
+    }
+  ],
+  "@context": {
+    "schema": "https://schema.org/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "rico": "https://www.ica.org/standards/RiC/ontology#",
+    "ric-rst": "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#",
+    "dct": "http://purl.org/dc/terms/"
+  }
+}

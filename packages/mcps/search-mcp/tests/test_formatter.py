@@ -283,7 +283,8 @@ def test_format_search_results_metadata_only_document():
     assert "🏷️  Type: Record / Volume" in out
     assert "📂 Context: Riksarkivet → Länsstyrelsen" in out
     assert "👤 Creator: Mora tingslag (1669)" in out
-    assert "🔗 View: https://sok.riksarkivet.se/x" in out
+    assert "🔗 Object page: https://sok.riksarkivet.se/x" in out
+    assert "open it in the chat with view_archive_object" in out
     # IIIF manifest is converted to a bildvisning viewer URL
     assert "🖼️  View Images: https://sok.riksarkivet.se/bildvisning/R0002497" in out
 
@@ -298,6 +299,8 @@ def test_format_search_results_metadata_only_falls_back_to_raw_iiif():
     out = _fmt().format_search_results(_result([rec], keyword="Stockholm"))
     assert "🖼️  IIIF: https://lbiiif.riksarkivet.se/collection/arkiv" in out
     assert "View Images:" not in out
+    # No object-page link shown, so no hint to open one.
+    assert "view_archive_object" not in out
 
 
 # --------------------------------------------------------------------------- #

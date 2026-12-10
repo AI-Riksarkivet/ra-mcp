@@ -21,4 +21,4 @@ ENV RA_MCP_STAGE_DATASETS="1" \
 
 # htr is excluded: htr_transcribe proxies the ZeroGPU HTR demo Space, whose
 # anonymous quota is instantly exhausted in production, so every call fails.
-CMD ["ra-serve", "--http", "--host", "0.0.0.0", "--port", "7860", "--modules", "search,browse,guide,viewer,pdf,diplomatics,sbl,sjomanshus,filmcensur,rosenberg,court,aktiebolag,faltjagare,suffrage,specialsok,dds,wincars,sj,tora"]
+CMD ["ra-serve", "--http", "--host", "0.0.0.0", "--port", "7860", "--modules", "search,browse,guide,viewer,pdf,archive,diplomatics,sbl,sjomanshus,filmcensur,rosenberg,court,aktiebolag,faltjagare,suffrage,specialsok,dds,wincars,sj,tora"]
