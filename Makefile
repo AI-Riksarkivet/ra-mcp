@@ -4,7 +4,7 @@
 install:
 	uv sync
 
-# Build the MCP App UIs (Svelte → single HTML file each): viewer, pdf, sbl
+# Build the MCP App UIs (Svelte → single HTML file each): viewer, pdf, sbl, archive
 build-ui:
 	npm install --prefix packages/mcps/viewer-mcp
 	npm run build --prefix packages/mcps/viewer-mcp
@@ -12,6 +12,8 @@ build-ui:
 	npm run build --prefix packages/mcps/pdf-mcp
 	npm install --prefix packages/mcps/sbl-mcp
 	npm run build --prefix packages/mcps/sbl-mcp
+	npm install --prefix packages/mcps/archive-mcp
+	npm run build --prefix packages/mcps/archive-mcp
 
 # Run MCP server (stdio transport)
 serve: build-ui

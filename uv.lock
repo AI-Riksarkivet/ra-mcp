@@ -21,6 +21,8 @@ members = [
     "ra-mcp",
     "ra-mcp-aktiebolag-lib",
     "ra-mcp-aktiebolag-mcp",
+    "ra-mcp-archive-lib",
+    "ra-mcp-archive-mcp",
     "ra-mcp-browse-cli",
     "ra-mcp-browse-lib",
     "ra-mcp-browse-mcp",
@@ -166,12 +168,12 @@ name = "black"
 version = "26.10.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "click", marker = "sys_platform != 'emscripten'" },
-    { name = "mypy-extensions", marker = "sys_platform != 'emscripten'" },
-    { name = "packaging", marker = "sys_platform != 'emscripten'" },
-    { name = "pathspec", marker = "sys_platform != 'emscripten'" },
-    { name = "platformdirs", marker = "sys_platform != 'emscripten'" },
-    { name = "pytokens", marker = "sys_platform != 'emscripten'" },
+    { name = "click" },
+    { name = "mypy-extensions" },
+    { name = "packaging" },
+    { name = "pathspec" },
+    { name = "platformdirs" },
+    { name = "pytokens" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/f8/65/a9611a6ec0a8c88d86e59385da02d68d9533f7e86a05913d20c67be54029/black-26.10.1.tar.gz", hash = "sha256:5f9f83beae62437e060dafd53d7f1fc327e3d3494f74d72ee5c2b73eb90fc4e7", size = 741979, upload-time = "2026-10-10T04:13:40.776Z" }
 wheels = [
@@ -2128,6 +2130,7 @@ dependencies = [
     { name = "opentelemetry-sdk" },
     { name = "py-key-value-aio", extra = ["disk"] },
     { name = "ra-mcp-aktiebolag-mcp" },
+    { name = "ra-mcp-archive-mcp" },
     { name = "ra-mcp-browse-mcp" },
     { name = "ra-mcp-court-mcp" },
     { name = "ra-mcp-dds-mcp" },
@@ -2231,6 +2234,7 @@ requires-dist = [
     { name = "py-key-value-aio", extras = ["disk"], specifier = ">=0.4.5" },
     { name = "ra-mcp-aktiebolag-mcp", editable = "packages/mcps/aktiebolag-mcp" },
     { name = "ra-mcp-aktiebolag-mcp", marker = "extra == 'aktiebolag'", editable = "packages/mcps/aktiebolag-mcp" },
+    { name = "ra-mcp-archive-mcp", editable = "packages/mcps/archive-mcp" },
     { name = "ra-mcp-browse-cli", marker = "extra == 'cli'", editable = "packages/cli/browse-cli" },
     { name = "ra-mcp-browse-mcp", editable = "packages/mcps/browse-mcp" },
     { name = "ra-mcp-court-mcp", editable = "packages/mcps/court-mcp" },
@@ -2321,6 +2325,40 @@ dependencies = [
 requires-dist = [
     { name = "fastmcp", specifier = "==3.4.10" },
     { name = "ra-mcp-aktiebolag-lib", editable = "packages/libs/aktiebolag-lib" },
+]
+
+[[package]]
+name = "ra-mcp-archive-lib"
+version = "0.1.0"
+source = { editable = "packages/libs/archive-lib" }
+dependencies = [
+    { name = "pydantic" },
+    { name = "ra-mcp-common" },
+    { name = "ra-mcp-iiif-lib" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "pydantic", specifier = ">=2.0" },
+    { name = "ra-mcp-common", editable = "packages/libs/common" },
+    { name = "ra-mcp-iiif-lib", editable = "packages/libs/iiif-lib" },
+]
+
+[[package]]
+name = "ra-mcp-archive-mcp"
+version = "0.1.0"
+source = { editable = "packages/mcps/archive-mcp" }
+dependencies = [
+    { name = "fastmcp" },
+    { name = "ra-mcp-archive-lib" },
+    { name = "ra-mcp-common" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "fastmcp", specifier = "==3.4.10" },
+    { name = "ra-mcp-archive-lib", editable = "packages/libs/archive-lib" },
+    { name = "ra-mcp-common", editable = "packages/libs/common" },
 ]
 
 [[package]]
@@ -3286,8 +3324,8 @@ name = "secretstorage"
 version = "3.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cryptography", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "jeepney", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
+    { name = "cryptography" },
+    { name = "jeepney" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/1c/03/e834bcd866f2f8a49a85eaff47340affa3bfa391ee9912a952a1faa68c7b/secretstorage-3.5.0.tar.gz", hash = "sha256:f04b8e4689cbce351744d5537bf6b1329c6fc68f91fa666f60a380edddcd11be", size = 19884, upload-time = "2025-11-23T19:02:53.191Z" }
 wheels = [
