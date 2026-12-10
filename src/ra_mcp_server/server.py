@@ -309,8 +309,10 @@ ENABLED MODULES:
 WORKFLOW: Start with search_transcribed or search_metadata to find documents.
 Use browse_document to read full page transcriptions of interesting results.
 Paginate searches (offset 0, 50, 100...) for comprehensive discovery.
-When the user asks about a specific archival unit (fonds, series, volume) or wants its details,
-view_archive_object shows its object page; pass the 'View' link (sok.riksarkivet.se/arkiv/...) from search results when you have it.
+To show the user an archival unit (fonds, series, volume), open it in the chat with view_archive_object
+rather than giving them a sok.riksarkivet.se/arkiv/... link to follow: pass the 'Object page' link from search results.
+Do this when the user asks about a unit, wants to see or open it, or one unit is the answer. Units you only mention
+in passing don't need the viewer.
 
 TOOL SELECTION:
 - Person/family lookup → search_metadata with name="..."
@@ -318,7 +320,7 @@ TOOL SELECTION:
 - Full-text in court records → search_transcribed with Solr syntax
 - Church records, estate inventories, military → search_metadata (these are cataloged but mostly not AI-transcribed)
 - Read document pages → browse_document with reference code from search results
-- Show an archival unit (arkiv/serie/volym) and its metadata → view_archive_object with the 'View' link from search results (or reference code)
+- Show an archival unit (arkiv/serie/volym) and its metadata → view_archive_object with the 'Object page' link from search results (or reference code), not an external link
 - Medieval charters (before 1540) → diplomatics:search_sdhk with keyword
 - Medieval parchment fragments → diplomatics:search_mpo with keyword (German terms)
 - View SDHK/MPO documents → view_manifest with IIIF manifest URL from search results

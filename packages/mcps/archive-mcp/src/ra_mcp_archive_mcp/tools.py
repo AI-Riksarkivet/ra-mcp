@@ -11,10 +11,11 @@ archive_mcp = FastMCP(
         "Render Riksarkivet archival object pages — fonds (arkiv), series (serie), volumes (volym) and other "
         "archival units — with their metadata read live from Riksarkivet's linked-data API. "
         "Use view_archive_object when the user asks about a specific archival unit, wants to see its details or "
-        "where it sits in the hierarchy, or when one unit is central to your answer. It shows the object page: "
+        "where it sits in the hierarchy, or when one unit is central to your answer. Prefer it to sending the user a "
+        "sok.riksarkivet.se/arkiv/... link: the page renders in the chat. It shows the object page: "
         "title, reference code, date, creator, holding institution, notes, the hierarchy, contents and image "
         "previews. There is no need to open a page for every unit you mention. Pass the sok.riksarkivet.se/arkiv/... "
-        "link (the 'View' link in search results) or an object id when you have one; a reference code works too "
+        "link (the 'Object page' link in search results) or an object id when you have one; a reference code works too "
         "but needs an extra lookup."
     ),
 )

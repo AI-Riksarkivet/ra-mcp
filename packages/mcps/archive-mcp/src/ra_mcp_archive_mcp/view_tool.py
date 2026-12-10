@@ -66,7 +66,7 @@ async def _build_result(identifier: str, children_offset: int, children_limit: i
             content=[
                 types.TextContent(
                     type="text",
-                    text=f"No archival object found for '{identifier}'. Check the reference code, or pass the 'View' link (sok.riksarkivet.se/arkiv/...) or object id from search results.",
+                    text=f"No archival object found for '{identifier}'. Check the reference code, or pass the 'Object page' link (sok.riksarkivet.se/arkiv/...) or object id from search results.",
                 )
             ]
         )
@@ -98,9 +98,11 @@ def register_view_tool(mcp: FastMCP) -> None:
             "dossier, map or other unit — rendered from live metadata. The page shows title, reference code, level, date, "
             "creator (arkivbildare), holding institution, notes, the hierarchy above it, a paged list of its contents, "
             "and image previews when it is digitised. "
-            "Use it when the user asks about a specific archival unit or wants to see its details, contents or place "
-            "in the hierarchy, or when one unit is central to your answer; it is not needed for every unit you mention. "
-            "Accepts the sok.riksarkivet.se/arkiv/... 'View' link from search results or an object id "
+            "Use it when the user asks about a specific archival unit or wants to see or open it, its contents or its "
+            "place in the hierarchy, or when one unit is central to your answer. Prefer it to sending the user a "
+            "sok.riksarkivet.se/arkiv/... link: the page renders right in the chat and they can browse from there. "
+            "It is not needed for every unit you mention. "
+            "Accepts the sok.riksarkivet.se/arkiv/... 'Object page' link from search results or an object id "
             "(yGQHHgW0hQVANqVjuw6fZ1); both are preferred, as they need no lookup. A reference code (SE/RA/310187/1) "
             "also works. The text result also summarises the metadata for you."
         ),
