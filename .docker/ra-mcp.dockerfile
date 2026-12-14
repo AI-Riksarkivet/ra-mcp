@@ -8,7 +8,7 @@ ARG BASE_IMAGE=base-default
 # Every one must be built here — each vite build emits src/<pkg>/dist/mcp-app.html, which the
 # wheel picks up (tool.hatch.build artifacts). Omitting one makes that App's ui:// resource
 # 500 at runtime (FileNotFoundError). Keep this in lockstep with `make build-ui`.
-FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS frontend-builder
+FROM node:22-alpine@sha256:2dcba0c1231f6aeb65339ab6c76a46f4c1e5f697de5a48243abdcbf50edbc498 AS frontend-builder
 
 # viewer-mcp UI -> /viewer/src/ra_mcp_viewer_mcp/dist
 WORKDIR /viewer
