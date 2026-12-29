@@ -132,7 +132,7 @@ The root package composes all enabled MCP sub-servers into a single server using
 
 ## Module System
 
-The root server has a registry of available modules (`AVAILABLE_MODULES` in `src/ra_mcp_server/server.py`). All 21 modules are enabled by default. The optional dataset/annotation modules are wrapped in `try/except ImportError`, so they only register when their dependencies (e.g. `lancedb`, `label-studio-sdk`) are installed.
+The root server has a registry of available modules (`AVAILABLE_MODULES` in `src/ra_mcp_server/server.py`). All 22 modules are enabled by default. The optional dataset/annotation modules are wrapped in `try/except ImportError`, so they only register when their dependencies (e.g. `lancedb`, `label-studio-sdk`) are installed.
 
 **Always-on core modules**
 

@@ -12,6 +12,7 @@ from fastmcp.server.providers.skills import SkillsDirectoryProvider
 from mcp.types import Icon
 from starlette.responses import FileResponse, JSONResponse
 
+from ra_mcp_archive_mcp import archive_mcp
 from ra_mcp_browse_mcp.tools import browse_mcp
 from ra_mcp_common.settings import settings
 from ra_mcp_guide_mcp.tools import guide_mcp
@@ -55,6 +56,12 @@ AVAILABLE_MODULES = {
     "pdf": {
         "server": pdf_mcp,
         "description": "Interactive PDF viewer with search, annotations, and PDF.js rendering",
+        "default": True,
+        "no_namespace": True,
+    },
+    "archive": {
+        "server": archive_mcp,
+        "description": "Riksarkivet object pages (fonds, series, volumes) rendered from live metadata",
         "default": True,
         "no_namespace": True,
     },
@@ -302,6 +309,10 @@ ENABLED MODULES:
 WORKFLOW: Start with search_transcribed or search_metadata to find documents.
 Use browse_document to read full page transcriptions of interesting results.
 Paginate searches (offset 0, 50, 100...) for comprehensive discovery.
+To show the user an archival unit (fonds, series, volume), open it in the chat with view_archive_object
+rather than giving them a sok.riksarkivet.se/arkiv/... link to follow: pass the 'Object page' link from search results.
+Do this when the user asks about a unit, wants to see or open it, or one unit is the answer. Units you only mention
+in passing don't need the viewer.
 
 TOOL SELECTION:
 - Person/family lookup → search_metadata with name="..."
@@ -309,6 +320,7 @@ TOOL SELECTION:
 - Full-text in court records → search_transcribed with Solr syntax
 - Church records, estate inventories, military → search_metadata (these are cataloged but mostly not AI-transcribed)
 - Read document pages → browse_document with reference code from search results
+- Show an archival unit (arkiv/serie/volym) and its metadata → view_archive_object with the 'Object page' link from search results (or reference code), not an external link
 - Medieval charters (before 1540) → diplomatics:search_sdhk with keyword
 - Medieval parchment fragments → diplomatics:search_mpo with keyword (German terms)
 - View SDHK/MPO documents → view_manifest with IIIF manifest URL from search results

@@ -1,0 +1,10 @@
+{
+  "@id": "http://data.riksarkivet.se/agent/iFeTA8hDrH646m3GjpvwY3",
+  "@type": "schema:Organization",
+  "schema:identifier": "SE/RA/722",
+  "schema:name": "Kommissorialrätt i Stockholm ang trolldomsväsendet",
+  "schema:startDate": "1676",
+  "@context": {
+    "schema": "https://schema.org/"
+  }
+}

@@ -79,7 +79,7 @@ class PlainTextFormatter:
             lines.append(f"👤 Creator: {prov_text}")
 
         if document.links and document.links.html:
-            lines.append(f"🔗 View: {document.links.html}")
+            lines.append(f"🔗 Object page: {document.links.html}")
 
         if document.links and document.links.image:
             bildvisaren_url = self._iiif_manifest_to_bildvisaren(document.links.image[0])
@@ -212,6 +212,11 @@ class PlainTextFormatter:
 
         lines.append("")
         lines.append("Tip: Use browse_document to read full pages of interesting results.")
+        if any(line.startswith("🔗 Object page:") for line in lines):
+            lines.append(
+                "Tip: To show the user a unit (arkiv/serie/volym), open it in the chat with view_archive_object "
+                "and its Object page link, instead of sending them the link."
+            )
 
         return "\n".join(lines)
 

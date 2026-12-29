@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Architecture
 
-The project is organized as a **uv workspace** with 45 packages under `packages/` plus a root server.
+The project is organized as a **uv workspace** with 47 packages under `packages/` plus a root server.
 This includes `ra-mcp-dataset-lib` (module `ra_mcp_dataset_lib`) — the shared LanceDB "spine"
 (one `SearchResult`; `get_lancedb` cached/thread-safe connections; `build_fts_index` +
 `build_scalar_indexes`; an instrumented `lancedb_fts_search`; SQL predicate builders; and the
@@ -35,6 +35,7 @@ ra-mcp/
 │   │   ├── oai-pmh-lib/        # ra-mcp-oai-pmh-lib: OAIPMHClient
 │   │   ├── search-lib/         # ra-mcp-search-lib: Search domain (models, client, operations)
 │   │   ├── browse-lib/         # ra-mcp-browse-lib: Browse domain (models, operations, url_generator)
+│   │   ├── archive-lib/        # ra-mcp-archive-lib: Archival object (fonds/series/volume) linked-data client
 │   │   └── <dataset>-lib/      # 14 dataset libs (diplomatics, sbl, sjomanshus, filmcensur,
 │   │                           #   rosenberg, court, aktiebolag, faltjagare, suffrage,
 │   │                           #   specialsok, dds, wincars, sj, tora)
@@ -45,6 +46,7 @@ ra-mcp/
 │   │   ├── htr-mcp/            # ra-mcp-htr-mcp: Handwritten text recognition (HTRflow)
 │   │   ├── viewer-mcp/         # ra-mcp-viewer-mcp: Interactive document viewer (MCP App UI)
 │   │   ├── pdf-mcp/            # ra-mcp-pdf-mcp: Interactive PDF viewer (MCP App UI)
+│   │   ├── archive-mcp/        # ra-mcp-archive-mcp: Riksarkivet object pages (MCP App UI)
 │   │   ├── label-mcp/          # ra-mcp-label-mcp: Label Studio import (optional)
 │   │   └── <dataset>-mcp/      # 14 dataset MCP servers (one per dataset lib above)
 │   └── cli/                    # CLI + TUI front-ends
@@ -107,6 +109,8 @@ ra-mcp/
 - [tools.py](packages/mcps/guide-mcp/src/ra_mcp_guide_mcp/tools.py): FastMCP server and MCP resources for historical guides from `resources/`
 - [server.py](packages/mcps/guide-mcp/src/ra_mcp_guide_mcp/server.py): Standalone entry point for isolated dev/testing
 
+**ra-mcp-archive-lib** / **ra-mcp-archive-mcp**: object pages for archival units (fonds, series, volumes). The lib reads `https://data.riksarkivet.se/archive/{id}.jsonld` (RiC-O / schema.org JSON-LD), resolves reference codes via the Search API, and assembles ancestors, a paged contents list, creator/holding institution and IIIF thumbnails (`ArchiveOperations.get_object_page`). The MCP exposes `view_archive_object` (model+app) and the app-only `load_archive_object`, with a Svelte UI in `ui/` (Riksarkivet logo + footer).
+
 **Dataset / feature MCP modules**: `htr-mcp`, `viewer-mcp`, `pdf-mcp`, `label-mcp`, and 13 LanceDB-backed dataset modules (each a `<name>-lib` + `<name>-mcp` pair): diplomatics, sbl, sjomanshus, filmcensur, rosenberg, court, aktiebolag, faltjagare, suffrage, specialsok, dds, wincars, sj, plus `tora` geocoding. These follow the same lib/mcp split.
 
 **Root package — ra-mcp** (depends on all always-on MCP packages; dataset + CLI packages are optional extras):
@@ -146,7 +150,7 @@ cd ra-mcp
 # Install dependencies (syncs workspace packages)
 uv sync
 
-# Build the viewer-mcp, pdf-mcp and sbl-mcp App UIs (npm build of each UI).
+# Build the viewer-mcp, pdf-mcp, sbl-mcp and archive-mcp App UIs (npm build of each UI).
 # Required before `ra serve`, or the MCP App UIs won't be built.
 make build-ui
 ```
@@ -610,6 +614,7 @@ Add to `claude_desktop_config.json`:
 ### Live HTTP APIs (Riksarkivet)
 The search/browse/viewer modules call these remote services directly:
 - **Search API**: `https://data.riksarkivet.se/api/records` - [Documentation](https://github.com/Riksarkivet/dataplattform/wiki/Search-API)
+- **Linked data (RDF)**: `https://data.riksarkivet.se/archive/{id}.jsonld` (also `.rdfxml`) and `https://data.riksarkivet.se/agent/{id}.jsonld` - [Documentation](https://github.com/Riksarkivet/dataplattform/wiki/RDF-representation)
 - **IIIF Collections**: `https://lbiiif.riksarkivet.se/collection/arkiv` - [Documentation](https://github.com/Riksarkivet/dataplattform/wiki/IIIF)
 - **IIIF Images**: `https://lbiiif.riksarkivet.se`
 - **ALTO XML**: `https://sok.riksarkivet.se/dokument/alto`
@@ -659,7 +664,7 @@ To add a new module (e.g., `ra-mcp-metadata`):
    - add `ra-mcp-metadata-lib`/`ra-mcp-metadata-mcp` under `[tool.uv.sources]` and `known-first-party`
 4. Register in [server.py](src/ra_mcp_server/server.py) `AVAILABLE_MODULES`.
 
-   **Always-on modules** (search, browse, guide, htr, viewer, pdf) are imported eagerly at the top of
+   **Always-on modules** (search, browse, guide, htr, viewer, pdf, archive) are imported eagerly at the top of
    the file and added to the `AVAILABLE_MODULES` dict literal:
 
    ```python
@@ -692,11 +697,11 @@ To add a new module (e.g., `ra-mcp-metadata`):
    ```
 
    Optional notes: set `"no_namespace": True` to mount the module's tools without a namespace prefix
-   (as viewer/pdf/sbl do).
+   (as viewer/pdf/sbl/archive do).
 
 5. Optionally add a CLI/TUI front-end and wire it into the relevant extra.
 
-The server currently registers 21 modules: 6 always-on (search, browse, guide, htr, viewer, pdf) plus
+The server currently registers 22 modules: 7 always-on (search, browse, guide, htr, viewer, pdf, archive) plus
 15 optional (label, diplomatics, sbl, sjomanshus, filmcensur, rosenberg, court, aktiebolag, faltjagare,
 suffrage, specialsok, dds, wincars, sj, tora).
 

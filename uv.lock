@@ -21,6 +21,8 @@ members = [
     "ra-mcp",
     "ra-mcp-aktiebolag-lib",
     "ra-mcp-aktiebolag-mcp",
+    "ra-mcp-archive-lib",
+    "ra-mcp-archive-mcp",
     "ra-mcp-browse-cli",
     "ra-mcp-browse-lib",
     "ra-mcp-browse-mcp",
@@ -2128,6 +2130,7 @@ dependencies = [
     { name = "opentelemetry-sdk" },
     { name = "py-key-value-aio", extra = ["disk"] },
     { name = "ra-mcp-aktiebolag-mcp" },
+    { name = "ra-mcp-archive-mcp" },
     { name = "ra-mcp-browse-mcp" },
     { name = "ra-mcp-court-mcp" },
     { name = "ra-mcp-dds-mcp" },
@@ -2231,6 +2234,7 @@ requires-dist = [
     { name = "py-key-value-aio", extras = ["disk"], specifier = ">=0.4.5" },
     { name = "ra-mcp-aktiebolag-mcp", editable = "packages/mcps/aktiebolag-mcp" },
     { name = "ra-mcp-aktiebolag-mcp", marker = "extra == 'aktiebolag'", editable = "packages/mcps/aktiebolag-mcp" },
+    { name = "ra-mcp-archive-mcp", editable = "packages/mcps/archive-mcp" },
     { name = "ra-mcp-browse-cli", marker = "extra == 'cli'", editable = "packages/cli/browse-cli" },
     { name = "ra-mcp-browse-mcp", editable = "packages/mcps/browse-mcp" },
     { name = "ra-mcp-court-mcp", editable = "packages/mcps/court-mcp" },
@@ -2321,6 +2325,40 @@ dependencies = [
 requires-dist = [
     { name = "fastmcp", specifier = "==3.4.10" },
     { name = "ra-mcp-aktiebolag-lib", editable = "packages/libs/aktiebolag-lib" },
+]
+
+[[package]]
+name = "ra-mcp-archive-lib"
+version = "0.1.0"
+source = { editable = "packages/libs/archive-lib" }
+dependencies = [
+    { name = "pydantic" },
+    { name = "ra-mcp-common" },
+    { name = "ra-mcp-iiif-lib" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "pydantic", specifier = ">=2.0" },
+    { name = "ra-mcp-common", editable = "packages/libs/common" },
+    { name = "ra-mcp-iiif-lib", editable = "packages/libs/iiif-lib" },
+]
+
+[[package]]
+name = "ra-mcp-archive-mcp"
+version = "0.1.0"
+source = { editable = "packages/mcps/archive-mcp" }
+dependencies = [
+    { name = "fastmcp" },
+    { name = "ra-mcp-archive-lib" },
+    { name = "ra-mcp-common" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "fastmcp", specifier = "==3.4.10" },
+    { name = "ra-mcp-archive-lib", editable = "packages/libs/archive-lib" },
+    { name = "ra-mcp-common", editable = "packages/libs/common" },
 ]
 
 [[package]]
