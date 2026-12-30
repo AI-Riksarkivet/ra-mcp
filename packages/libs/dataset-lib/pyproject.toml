@@ -5,7 +5,7 @@ description = "Shared LanceDB spine for the ra-mcp dataset libraries — SearchR
 requires-python = ">=3.13"
 dependencies = [
     "lancedb>=0.20,<1",
-    "pyarrow>=18,<25",
+    "pyarrow>=26.0.1,<27",
     "pydantic>=2,<3",
     "opentelemetry-api>=1.45.2",
     "ra-mcp-common",
