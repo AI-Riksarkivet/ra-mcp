@@ -15,7 +15,7 @@ dependencies = [
     "ra-mcp-common",
     "ra-mcp-dataset-lib",
     "lancedb>=0.20,<1",
-    "pyarrow>=18,<25",
+    "pyarrow>=26.0.1,<27",
     "pydantic>=2,<3",
 ]
 
